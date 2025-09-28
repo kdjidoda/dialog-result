@@ -1,0 +1,11 @@
+C:\Users\Ucenik\source\repos\Dialog Result\Dialog Result\bin\Debug\Dialog Result.exe.config
+C:\Users\Ucenik\source\repos\Dialog Result\Dialog Result\bin\Debug\Dialog Result.exe
+C:\Users\Ucenik\source\repos\Dialog Result\Dialog Result\bin\Debug\Dialog Result.pdb
+C:\Users\Ucenik\source\repos\Dialog Result\Dialog Result\obj\Debug\Dialog Result.csproj.AssemblyReference.cache
+C:\Users\Ucenik\source\repos\Dialog Result\Dialog Result\obj\Debug\Dialog_Result.Form1.resources
+C:\Users\Ucenik\source\repos\Dialog Result\Dialog Result\obj\Debug\Dialog_Result.Properties.Resources.resources
+C:\Users\Ucenik\source\repos\Dialog Result\Dialog Result\obj\Debug\Dialog Result.csproj.GenerateResource.cache
+C:\Users\Ucenik\source\repos\Dialog Result\Dialog Result\obj\Debug\Dialog Result.csproj.CoreCompileInputs.cache
+C:\Users\Ucenik\source\repos\Dialog Result\Dialog Result\obj\Debug\Dialog Result.exe
+C:\Users\Ucenik\source\repos\Dialog Result\Dialog Result\obj\Debug\Dialog Result.pdb
+C:\Users\Ucenik\source\repos\Dialog Result\Dialog Result\obj\Debug\Dialog Result.exe.config
